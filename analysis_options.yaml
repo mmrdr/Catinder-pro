@@ -1,0 +1,25 @@
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    # Стиль кода
+    - always_declare_return_types
+    - prefer_const_constructors
+    - prefer_const_literals_to_create_immutables
+    - prefer_final_locals
+    - unnecessary_new
+    - sort_child_properties_last
+    
+    - avoid_print
+    - avoid_empty_else
+    - await_only_futures
+    - empty_statements
+    - unnecessary_this
+    
+    - use_key_in_widget_constructors
+    - sized_box_for_whitespace
+
+analyzer:
+  errors:
+    missing_return: error
+    dead_code: error
