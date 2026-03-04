@@ -124,31 +124,35 @@ flutter build apk
 ## Картинки
 
 **Онбординг**
+![](images_for_readme/онбординг.png)
 
 
 **Регистрация**
+![](images_for_readme/регистрация.png)
 
 
 **Вход**
+![](images_for_readme/вход.png)
 
 
 **Милый котик на главном экране**
+![](images_for_readme/Screenshot_1765189096.png)
 
 
 **Крутой котик на главном экране**
-
+![](images_for_readme/Screenshot_1765198364.png)
 
 **Экран списка пород**
-
+![](images_for_readme/Screenshot_1765198370.png)
 
 **Экран поиска породы**
-
+![](images_for_readme/Screenshot_1765198382.png)
 
 **Детальный экран породы**
-
+![](images_for_readme/Screenshot_1765198393.png)
 
 **Экран лайкнутых котиков**
-
+![](images_for_readme/Screenshot_1765198400.png)
 
 ## Скачать этот прорыв в кошачьих знакомствах
 
